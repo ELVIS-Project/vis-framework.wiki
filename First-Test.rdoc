@@ -8,30 +8,30 @@ Here's example python code that exports a .csv file onto your desktop with the f
     from vis.models.aggregated_pieces import AggregatedPieces
     from pandas import DataFrame
 
-# Import some downloaded files
+    # Import some downloaded files
     import os
     cwd=os.getcwd()
     fileDir=cwd+'/vis/mydatabase/Bach/test/' # filed with .mid files
     files=os.listdir(fileDir) # a list of all files in the directory
 
-# prepare inputs and output-collectors
+    # prepare inputs and output-collectors
     ind_ps = [IndexedPiece(os.path.abspath(fileDir+x)) for x in files]
     interval_settings = {'quality': True}
-    ngram_settings = {'vertical': [0], 'n': 3}  # change 'n' as required
+    ngram_settings = {'vertical': [0], 'n': 2}  # change 'n' as required
     ngram_freqs = []
 
-# prepare for and run the NGramIndexer
+    # prepare for and run the NGramIndexer
     for piece in ind_ps:
         intervals = piece.get_data([noterest.NoteRestIndexer, interval.HorizontalIntervalIndexer], interval_settings)
         for part in intervals:
             ngram_freqs.append(piece.get_data([ngram.NGramIndexer, frequency.FrequencyExperimenter], ngram_settings, [part]))
  
-# aggregate results of all pieces
+    # aggregate results of all pieces
     agg_p = AggregatedPieces(ind_ps)
     result = agg_p.get_data([aggregator.ColumnAggregator], [], {}, ngram_freqs)
     result = DataFrame({'Frequencies': result})
 
-# output a csv
+    # output a csv
     result.to_csv('/Users/mikewinters/Desktop/that.csv')
 
 %%%%%%
