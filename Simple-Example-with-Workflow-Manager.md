@@ -2,13 +2,13 @@ The workflow manager is really cool and simplifies the code.
 
 The following example exports a sorted list of vertical intervals, arranged by the number of occurrences.  
 
-` from vis.workflow import WorkflowManager
+`from vis.workflow import WorkflowManager`
 
-import os
+`import os
 cwd=os.getcwd()
 fileDir=cwd+'/test/'
 files=os.listdir(fileDir)
-print files
+print files`
 
 wm = WorkflowManager([fileDir+x for x in files])
 wm.load('pieces')
