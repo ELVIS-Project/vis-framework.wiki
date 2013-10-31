@@ -4,7 +4,9 @@ The following example exports a sorted list of vertical intervals, arranged by t
 
 ```code
 
-code```
+code
+
+```
 (({this}))
 (({from vis.workflow import WorkflowManager}))
 
