@@ -4,11 +4,11 @@ The following example exports a sorted list of vertical intervals, arranged by t
 
 `from vis.workflow import WorkflowManager`
 
-`import os`  
-`cwd=os.getcwd()`  
-`fileDir=cwd+'/test/'`  
-`files=os.listdir(fileDir)`  
-`print files`  
+`import os  
+cwd=os.getcwd()  
+fileDir=cwd+'/test/'   
+files=os.listdir(fileDir)   
+print files`  
 
 wm = WorkflowManager([fileDir+x for x in files])
 wm.load('pieces')
