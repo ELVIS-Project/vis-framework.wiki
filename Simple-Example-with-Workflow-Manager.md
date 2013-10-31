@@ -2,7 +2,9 @@ The workflow manager is really cool and simplifies the code.
 
 The following example exports a sorted list of vertical intervals, arranged by the number of occurrences.
 
+`code
 
+code`
 (({this}))
 (({from vis.workflow import WorkflowManager}))
 
