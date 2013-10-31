@@ -29,5 +29,5 @@ For this, and in all examples, you should have the 'vis' folder in the directory
 ```
 cd ~/Desktop
 ls
-test.py test vis
+test.py test **vis**
 ```
