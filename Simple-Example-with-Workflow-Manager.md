@@ -16,7 +16,7 @@ wm.run('intervals')
 wm.export('CSV','output_filename')
 ```
 
-Which will work if you run this script in python in the directory ABOVE the vis. For example, if 'vis' is in a folder on the desktop, and test.py is on the desktop, in Terminal, you run:
+Which will work if you run this script in python in the directory ABOVE the vis directory. For example, if 'vis' is in a folder on the desktop (called vis), and test.py is on the desktop, in Terminal, you run:
 ```
 cd ~/Desktop
 python test.py
