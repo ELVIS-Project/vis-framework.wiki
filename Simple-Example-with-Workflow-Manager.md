@@ -24,10 +24,12 @@ python test.py
 ```
 And the output is a .csv file in 'output_filename.csv' on your desktop.
 
-For this, and in all examples, you should have the 'vis' folder in the directory you are running your scripts in.  In the previous example, you should also have the 'vis' folder on your desktop:
+For this, and in all examples, you should have the 'vis' folder in the directory you are running your scripts in.  In the previous example, you should also have the 'vis' folder on your desktop.  i.e. in Terminal
 
 ```
 cd ~/Desktop
 ls
-test.py test **vis**
 ```
+includes
+`test.py test vis`
+
