@@ -23,5 +23,8 @@ python test.py
 ```
 And the output is a .csv file in 'output_filename.csv' on your desktop.
 
+For this script, your music files (for me .xml) are in a folder called 'test', which is also on the desktop.
+
+
 
 )
