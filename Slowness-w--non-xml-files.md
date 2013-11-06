@@ -5,7 +5,7 @@ from vis.workflow import WorkflowManager
  
 import os
 cwd=os.getcwd()
-fileDir=cwd+'/mid/'
+fileDir=cwd+\'/mid/'
 files=os.listdir(fileDir)
 print files
  
