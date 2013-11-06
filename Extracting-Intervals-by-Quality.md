@@ -3,10 +3,11 @@ In the following code, intervals are extracted by their quality (e.g. Major-7th,
 To do this, I use the Workflow Manager, a python class in the VIS framework that simplifies the amount of code you need to write.  
 
 Steps:
-1. Write a file with the following code, 
-2. Save it as test.py in a folder that holds both the "vis" folder and a folder called "xml" that holds a bunch of .xml files.
-3. Open terminal and `cd` into the directory above the "vis" folder
-4. Run `python test.py'
+
+1. Write a file with the following code,  
+2. Save it as test.py in a folder that holds both the "vis" folder and a folder called "xml" that holds a bunch of .xml files.   
+3. Open terminal and `cd` into the same place as "test.py" 
+4. Run `python test.py'     
 
 ```
 from vis.workflow import WorkflowManager 
