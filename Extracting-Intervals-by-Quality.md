@@ -7,7 +7,7 @@ Steps:
 1. Write a file with the following code,  
 2. Save it as test.py in a folder that holds both the "vis" folder and a folder called "xml" that holds a bunch of .xml files.   
 3. Open terminal and `cd` into the same place as "test.py" 
-4. Run `python test.py'     
+4. Run `python test.py`    
 
 ```
 from vis.workflow import WorkflowManager 
