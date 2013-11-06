@@ -13,6 +13,6 @@ wm = WorkflowManager([fileDir+x for x in files])
 wm.load('pieces')  
 ```
 
-The problem is mostly in the fact that Music21 (the converter) was not made for non-xml file types.  If you are working with a large database of these file types, you might therefore explore external solutions to .xml conversion.  
+The problem is mostly in the fact that Music21 (the converter) was not made for non-xml file types.  If you are working with a large database of non-xml file types, you might therefore explore external solutions to .xml conversion.  
 
 Hopefully in the future this slowness can be overcome in the VIS/music21 framework.
