@@ -1,4 +1,4 @@
-In the following code, intervals are extracted by their quality (e.g. Major-7th, minor-3rd, Augmented-4th, Diminished-5th).
+In the following code, intervals are extracted by their quality (e.g., Major 7th, minor 3rd, Augmented 4th, diminished 5th).
 
 To do this, I use the Workflow Manager, a python class in the VIS framework that simplifies the amount of code you need to write, and the `.settings` method, which I use to set the type of analysis for VIS to do (i.e. `'interval quality','true'`) in the following code.
 
