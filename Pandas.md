@@ -22,6 +22,18 @@ dataframe1['noterest.NoteRestIndexer']['0']
 dataframe1.index
 ```
 
+### Describe
+
+```python
+score.describe()
+```
+
+### Each index
+
+```python
+score.values
+```
+
 ## Filtering
 
 The first step in this method of filtering is to concatentate the dataframes containing the information you will want to look at.
