@@ -24,7 +24,6 @@ dataframe1.index
 
 ## Filtering
 
-#### Theory
 The first step in this method of filtering is to concatentate the dataframes containing the information you will want to look at.
 ```python
 combined = pandas.concat([dataframe1, dataframe2], axis=1)
@@ -44,5 +43,26 @@ result = location[condition]
 
 This is fairly abstract, so let's look at a musical example to make sense of this.
 
-#### Musical Example
+#### Musical Example #1
 
+In order to perform one of these filterings, we first need to decide what question we want to ask. For this example, let's find out what intervals occur against the bass voice, when the bass is singing an F3. This involves first finding both the notes of the piece and the intervals.
+
+Our condition is the bass voice singing F3, and the location at which we're looking for meaningful results is the intervals against the bass.
+
+```python
+import music21
+import pandas
+from vis.analyzers.indexers import noterest, interval
+
+piece = music21.converter.parse('example.xml')
+score = noterest.NoteRestIndexer(piece).run()
+
+settings = {'simple or compound': 'compound', 'quality': True}
+vints = interval.IntervalIndexer(score, settings).run()
+
+combined = pandas.concat([score, vints], axis=1)
+condition = combined.loc[:, 'noterestNoteRestIndexer']['3'] == 'F3'
+
+location = combined.loc[:, 'interval.IntervalIndexer'][['0,3', '1,3', '2,3']]
+result = location[condition]
+```
