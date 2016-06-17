@@ -1,13 +1,14 @@
 # Pandas
 
-* What is pandas?
-* How does VIS use pandas?
-* Terminology
-* Pandas basics
-* One step further
-* Advanced pandas
+* [What is _pandas_?](#what-is-pandas)
+* [How does VIS use _pandas_?](#how-does-vis-use-pandas)
+* [Terminology](#terminology)
+* [_pandas_ Basics](#pandas-basics)
+* [One Step Beyond](#one-step-beyond)
+* [Advanced _pandas_](#advanced-pandas)
 
 ## What is pandas?
+
 Pandas is a python package designed for easily structuring, displaying and manipulating data. The main parts you need to know are Series and DataFrames. Series are tables that only contain a single column, while DataFrames contain many Series (or columns). The distinction might not seem that big, but when we get into it, they often function differently.
 
 ## How does VIS use pandas?
@@ -166,7 +167,7 @@ top                           A4   C4  D4   F3
 freq                          41   30  13   31
 ```
 
-## One Step Further
+## One Step Beyond
 
 One of the most basic things that you might find yourself wanting to do is separate out the parts of the piece you are looking at. There are a few ways of doing this. The most straightforward way is to index by the part name. First, however you will have to index into the first layer of the MultiIndex. This means adding the name of the indexer to your index:
 ```python
@@ -195,4 +196,3 @@ and if you want to see that offset in a particular part:
 ```python
 dataframe[('noterest.NoteRestIndexer', '2')].loc[8]
 ```
-
