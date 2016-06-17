@@ -11,10 +11,14 @@
 
 Pandas is a python package designed for easily structuring, displaying and manipulating data. The main parts you need to know are Series and DataFrames. Series are tables that only contain a single column, while DataFrames contain many Series (or columns). The distinction might not seem that big, but when we get into it, they often function differently.
 
+[haut de la page](#pandas)
+
 ## How does VIS use pandas?
 We use pandas in VIS to create the output of the indexers. It not only provides a nice way of visualizing said output, but also makes the internal work of the indexers much easier. Another benefit is that we can directly output pandas DataFrames to csv files, which can be viewed in Excel.
 
 Pandas also has a lot of its own features that can be useful for making your analyses more powerful without having to do a lot of your own scripting. If you want to read more about pandas on your own, [this](http://pandas.pydata.org/pandas-docs/stable/index.html#) is a good place to do that. However, we will also walk you through some of the most applicable features in this documentation and demonstrate how using pandas directly is easier and faster.
+
+[haut de la page](#pandas)
 
 ## Terminology
 
@@ -86,6 +90,8 @@ Parts                          0     1     2    3
 There is an extra layer of abstraction here, but also additional information that is important for us to see what data we're actually looking at.
 
 These are just some of the basic terms that you will come across later on. As long as you understand the basics now, more will become clear as you learn to use them.
+
+[haut de la page](#pandas)
 
 ## Pandas Basics
 
@@ -167,6 +173,8 @@ top                           A4   C4  D4   F3
 freq                          41   30  13   31
 ```
 
+[haut de la page](#pandas)
+
 ## One Step Beyond
 
 One of the most basic things that you might find yourself wanting to do is separate out the parts of the piece you are looking at. There are a few ways of doing this. The most straightforward way is to index by the part name. First, however you will have to index into the first layer of the MultiIndex. This means adding the name of the indexer to your index:
@@ -196,3 +204,5 @@ and if you want to see that offset in a particular part:
 ```python
 dataframe[('noterest.NoteRestIndexer', '2')].loc[8]
 ```
+
+[haut de la page](#pandas)
