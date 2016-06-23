@@ -293,4 +293,5 @@ Parts                          0     1     2    3
 40                            G4    B3    G3   E3
 ```
 Notice that though, like ```dropna()``` all the NaN's have been removed, this time there are no offsets missing, and there are a lot more repetitions in the notes being shown.
+
 [haut de la page](#pandas)
