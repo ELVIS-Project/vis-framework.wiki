@@ -12,11 +12,11 @@ Command lines are instructions that you give to your computer in the form of tex
 
 Whatever program you choose, this will serve as the interface between you and the VIS framework. After installing VIS, you will be able to give VIS-specific commands, but there are some generic commands that you should learn first (these are the same for all operating systems):
 
-*`pwd` _print working directory_ shows you which folder you are currently working from; files that are generated as results of an analysis (e.g., spreadsheets, image files) will be saved to the working directory
-*`cd` _change directory_ allows you to move between folders; type `cd` followed by the name of the folder where you want to go (the folder name you specify must be one level up or down from the folder you are currently in)
-*`ls` _list directory_ shows a list of the contents of the folder you are currently in
-*`mkdir` _make directory_ allows you to create a new folder within your current folder
-*`exit` _exit_ will exit the command-line interface
+* `pwd` _print working directory_ shows you which folder you are currently working from; files that are generated as results of an analysis (e.g., spreadsheets, image files) will be saved to the working directory
+* `cd` _change directory_ allows you to move between folders; type `cd` followed by the name of the folder where you want to go (the folder name you specify must be one level up or down from the folder you are currently in)
+* `ls` _list directory_ shows a list of the contents of the folder you are currently in
+* `mkdir` _make directory_ allows you to create a new folder within your current folder; type `mkdir` followed by the name of the new folder you want to create 
+* `exit` _exit_ will exit the command-line interface
 
 ## 2. Installing Python
 
@@ -30,7 +30,7 @@ If you have a Mac computer, you do not need to download Python. Simply open your
 
 If you are using Windows, you need to download Python first. Go to [https://www.python.org/downloads/](https://www.python.org/downloads/) and download Python 2.7.11. Do not download Python 3.5.1.
 
-After downloading Python, open your command-line interface (PowerShell), type `python` and press Enter. If nothing happens, you may have to specify the exact location (i.e., file path)of Python on your machine, e.g., `C:\Python27\python.exe`
+After downloading Python, open your command-line interface (PowerShell), type `python` and press Enter. If nothing happens, you may have to specify the exact location (i.e., file path) of Python on your machine, e.g., `C:\Python27\python.exe`
 
 ## 3. Installing the VIS Framework
 
