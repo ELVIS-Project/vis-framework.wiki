@@ -1,9 +1,9 @@
 # Getting Started
 
-1. [Learning to use command lines](#learning-to-use-command-lines)
-2. [Installing Python](#installing-python)
-3. Installing music21
-4. [Installing the VIS Framework](#installing-the-vis-framework)
+1. [Learning to use command lines](#1-learning-to-use-command-lines)
+2. [Installing Python](#2-installing-python)
+3. [Installing music21](#3-installing-music21) 
+4. [Installing the VIS Framework](#4-installing-the-vis-framework)
 5. Looking for help
 
 ## 1. Learning to use command lines
@@ -32,6 +32,10 @@ If you are using Windows, you need to download Python first. Go to [https://www.
 
 After downloading Python, open your command-line interface (PowerShell), type `python` and press Enter. If nothing happens, you may have to specify the exact location (i.e., file path) of Python on your machine, e.g., `C:\Python27\python.exe`
 
-## 3. Installing the VIS Framework
+## 3. Installing music21
+
+`music21` is a collection of specialized tools for music analysis that run in Python. To install `music21`, go to the `music21` [releases](https://github.com/cuthbertLab/music21/releases) page. Windows users should download the easy installer ending with `win32.exe`, Mac users should download the file at the top of the list ending with `tar.gz` and then unpack and run the `installer.command` file. For more information, see Chapter 1 of the `music21` [User's Guide](http://web.mit.edu/music21/doc/usersGuide/usersGuide_01_installing.html#usersguide-01-installing).
+
+## 4. Installing the VIS Framework
 
 The VIS framework is a _package_ for Python. Packages are collections of open-source software that are written and run using Python. The most up-to-date version of the VIS framework can be downloaded from the Python Package Index (PyPI) at [python.org/pypi/vis-framework/](https://pypi.python.org/pypi/vis-framework/).
