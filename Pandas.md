@@ -245,6 +245,7 @@ and then call ```dropna()``` on it:
 36       A4
 40       G4
 ```
+One of the issues with ```dropna()``` is that you can easily remove way too much of the dataframe than you meant to. ```dropna()``` has a setting called 'how' that has two options: 'all' and 'any'. 'All' only removes rows that contain all NaN's. You should find any rows like this in the standard VIS output, but if you've done other post-processing at this point, this can be a very useful tool. The 'any' option will remove all rows that have at least one NaN in them. Since it does this by default, it can be dangerous to call ```dropna()``` on a DataFrame, which is why I tend to call it on Series. Either way, you might find your own use for this tool in your analyses.
 
 ```fillna()``` is another very useful DataFrame manipulation. It simply fills in the NaN's with other values, that you can specify when you call the function. The most useful for our purposes (because music is linear) is forward fill. This means that instead of only showing the note name when it is attacked, we can show it at every offset that it is sounding. For example, take the normal indexer results:
 ```
