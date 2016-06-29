@@ -13,20 +13,20 @@ _pandas_ onto itself is a very powerful Python data wrangling library. The major
 2. [Chris Albon's Site](http://chrisalbon.com), especially his Python/Data Wrangling sections
 3. [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2), by [Becky Sweger](http://www.swegler.com/becky/blog/2014/08/06/useful-pandas-snippets/)
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
 
 ## What is _pandas_?
 
 _Pandas_ is a python package designed for easily structuring, displaying and manipulating data. The main parts you need to know are Series and DataFrames. Series are tables that only contain a single column, while DataFrames contain many Series (or columns). The distinction might not seem that big, but when we get into it more, you'll see that they often function differently.
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
 
 ## How does VIS use _pandas_?
 We use _pandas_ in VIS to create the output of the indexers. It not only provides a nice way of visualizing said output, but also makes the internal work of the indexers much easier. Another benefit is that we can directly output _pandas_ DataFrames to csv files, which can be viewed in Excel.
 
 _Pandas_ also has a lot of its own features that can be useful for making your analyses more powerful without having to do a lot of your own scripting. If you want to read more about _pandas_ on your own, [this](http://pandas.pydata.org/pandas-docs/stable/index.html#) is a good place to do that. However, we will also walk you through some of the most applicable features in this documentation and demonstrate how using _pandas_ directly is easier and faster than many of the other work-arounds.
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
 
 ## Terminology
 
@@ -99,7 +99,7 @@ There is an extra layer of abstraction here, but also additional information tha
 
 These are just some of the basic terms that you will come across later on. As long as you understand the basics now, more will become clear as you learn to use them.
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
 
 ## _Pandas_ Basics
 
@@ -181,7 +181,7 @@ top                           A4   C4  D4   F3
 freq                          41   30  13   31
 ```
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
 
 ## One Step Beyond
 
@@ -303,4 +303,4 @@ Parts                          0     1     2    3
 ```
 Notice that though, like ```dropna()``` all the NaN's have been removed, this time there are no offsets missing, and there are a lot more repetitions in the notes being shown.
 
-[haut de la page](#pandas)
+[haut de la page](#start-of-content)
