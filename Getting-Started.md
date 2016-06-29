@@ -1,5 +1,3 @@
-# Getting Started
-
 1. [Learning to use command lines](#1-learning-to-use-command-lines)
 2. [Installing Python](#2-installing-python)
 3. [Installing music21](#3-installing-music21) 
