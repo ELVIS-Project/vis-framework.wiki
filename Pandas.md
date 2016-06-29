@@ -1,4 +1,4 @@
-[](#pandas)
+<a name="pandas"></a>
 * [Introduction](#introduction)
 * [What is _pandas_?](#what-is-pandas)
 * [How does VIS use _pandas_?](#how-does-vis-use-pandas)
