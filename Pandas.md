@@ -9,6 +9,7 @@
 
 ## Introduction
 _pandas_ onto itself is a very powerful Python data wrangling library. The majority of what's written here is how to use _pandas_ as part of the vis-framework. However, it would only enhance your foo to read more about _pandas_ at the following sites:
+
 1. [Pandas Data Analysis Site](http://pandas.pydata.org)
 2. [Chris Albon's Site](http://chrisalbon.com), especially his Python/Data Wrangling sections
 3. [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2), by [Becky Sweger](http://www.swegler.com/becky/blog/2014/08/06/useful-pandas-snippets/)
