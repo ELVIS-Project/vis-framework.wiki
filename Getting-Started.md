@@ -2,7 +2,6 @@
 2. [Installing Python](#2-installing-python)
 3. [Installing music21](#3-installing-music21) 
 4. [Installing the VIS Framework](#4-installing-the-vis-framework)
-5. Looking for help
 
 ## 1. Learning to use command lines
 
