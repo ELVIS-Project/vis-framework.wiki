@@ -41,14 +41,14 @@ The VIS Framework is a _package_ for Python. Packages are software bundles that 
 
 With this command, you don't need to download anything from PyPI: Python can do it all automatically. Open your command line interface, type `pip install vis-framework`, and press Enter. If your computer tells you that `pip` is not recognized, you will have to specify the exact location (i.e., file path) of `pip` on your machine. If you have installed Python 2.7.11, then `pip` is located in `C:\Python27\Scripts`. Type `C:\Python27\Scripts\pip install vis-framework` and press Enter.
 
-_If you're feeling adventurous, you can navigate instead to the_ `Scripts` _folder using the_ `cd` _command, and then use_ `pip install vis-framework` _from there. This is more work than typing in the entire file path all at once, but also good practice._
+_If you're feeling adventurous, you can navigate instead to the_ `Scripts` _folder using the_ `cd` _command, and then use_ `pip install vis-framework` _from there. This is more work than typing the entire file path in a single command, but also good practice._
 
 This installation can take several minutes, but it will save lots of set-up time by installing all of the necessary libraries (including _music21_ and _pandas_) at once. If your installation is successful, your command line interface will say something like this:
 
-`Installing collected packages: music21, six, python-dateutil, numpy, pytz, pandas, vis-framework`
-`Running setup.py install for music21 ... done`
-`Running setup.py install for vis-framework ... done`
-`Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`
+`Installing collected packages: music21, six, python-dateutil, numpy, pytz, pandas, vis-framework`  
+`Running setup.py install for music21 ... done`  
+`Running setup.py install for vis-framework ... done`  
+`Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`  
 
 [haut de la page](#start-of-content)
 
