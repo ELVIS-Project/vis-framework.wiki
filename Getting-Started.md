@@ -47,31 +47,29 @@ This installation can take several minutes, but it will save lots of set-up time
 
 `C:\Python27\Scripts\pip install vis-framework
 Collecting vis-framework
-  Downloading vis-framework-2.4.1.tar.bz2 (364kB)
-    100% |################################| 368kB 716kB/s
+Downloading vis-framework-2.4.1.tar.bz2 (364kB)
+100% |################################| 368kB 716kB/s
 Collecting music21==2.1.2 (from vis-framework)
-  Downloading music21-2.1.2.tar.gz (56.7MB)
-    100% |################################| 56.7MB 9.4kB/s
+Downloading music21-2.1.2.tar.gz (56.7MB)
+100% |################################| 56.7MB 9.4kB/s
 Collecting pandas<0.17,>=0.14.1 (from vis-framework)
-  Downloading pandas-0.16.2-cp27-none-win32.whl (3.6MB)
-    100% |################################| 3.6MB 138kB/s
+Downloading pandas-0.16.2-cp27-none-win32.whl (3.6MB)
+100% |################################| 3.6MB 138kB/s
 Collecting python-dateutil (from pandas<0.17,>=0.14.1->vis-framework)
-  Downloading python_dateutil-2.5.3-py2.py3-none-any.whl (201kB)
-    100% |################################| 204kB 781kB/s
+Downloading python_dateutil-2.5.3-py2.py3-none-any.whl (201kB)
+100% |################################| 204kB 781kB/s
 Collecting numpy>=1.7.0 (from pandas<0.17,>=0.14.1->vis-framework)
-  Downloading numpy-1.11.1-cp27-none-win32.whl (6.5MB)
-    100% |################################| 6.5MB 59kB/s
+Downloading numpy-1.11.1-cp27-none-win32.whl (6.5MB)
+100% |################################| 6.5MB 59kB/s
 Collecting pytz>=2011k (from pandas<0.17,>=0.14.1->vis-framework)
-  Downloading pytz-2016.6-py2.py3-none-any.whl (481kB)
-    100% |################################| 481kB 648kB/s
+Downloading pytz-2016.6-py2.py3-none-any.whl (481kB)
+100% |################################| 481kB 648kB/s
 Collecting six>=1.5 (from python-dateutil->pandas<0.17,>=0.14.1->vis-framework)
-  Downloading six-1.10.0-py2.py3-none-any.whl
-Installing collected packages: music21, six, python-dateutil, numpy, pytz, panda
-s, vis-framework
-  Running setup.py install for music21 ... done
-  Running setup.py install for vis-framework ... done
-Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-
-2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`
+Downloading six-1.10.0-py2.py3-none-any.whl
+Installing collected packages: music21, six, python-dateutil, numpy, pytz, pandas, vis-framework
+Running setup.py install for music21 ... done
+Running setup.py install for vis-framework ... done
+Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`
 
 [haut de la page](#start-of-content)
 
