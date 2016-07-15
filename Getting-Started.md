@@ -17,7 +17,7 @@ Whatever program you choose, this will serve as the interface between you and th
 * `mkdir` _make directory_ allows you to create a new folder within your current folder; type `mkdir` followed by the name of the new folder you want to create 
 * `exit` _exit_ will exit the command-line interface
 
-[haut de la page](#getting-started)
+[haut de la page](#start-of-content)
 
 ## 2. Installing Python
 
@@ -33,7 +33,7 @@ If you are using Windows, you need to download Python first. Go to [https://www.
 
 After downloading Python, open your command-line interface (PowerShell), type `python` and press Enter. If nothing happens, you may have to specify the exact location (i.e., file path) of Python on your machine, e.g., `C:\Python27\python.exe`
 
-[haut de la page](#getting-started)
+[haut de la page](#start-of-content)
 
 ## 3. Installing the VIS Framework
 
@@ -68,18 +68,15 @@ Collecting six>=1.5 (from python-dateutil->pandas<0.17,>=0.14.1->vis-framework)
   Downloading six-1.10.0-py2.py3-none-any.whl
 Installing collected packages: music21, six, python-dateutil, numpy, pytz, panda
 s, vis-framework
-  Found existing installation: music21 3.0.3
-    Uninstalling music21-3.0.3:
-      Successfully uninstalled music21-3.0.3
   Running setup.py install for music21 ... done
   Running setup.py install for vis-framework ... done
 Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-
 2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`
 
-[haut de la page](#getting-started)
+[haut de la page](#start-of-content)
 
 ## 4. Verifying Your Installation
 
 
 
-[haut de la page](#getting-started)
+[haut de la page](#start-of-content)

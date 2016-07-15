@@ -1,1 +1,1 @@
-## VIS Framework Documentation
+## The VIS Framework Documentation
