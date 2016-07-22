@@ -1,13 +1,13 @@
 # Getting Started
 
-1. [Learning to use command lines](#1-learning-to-use-command-lines)
+1. [Learning to use the command line](#1-learning-to-use-command-lines)
 2. [Installing Python](#2-installing-python)
 3. [Installing the VIS Framework](#3-installing-the-vis-framework)
 4. [Verifying your installation](#4-verifying-your-installation)
 
-## 1. Learning to use command lines
+## 1. Learning to use the command line
 
-Command lines are instructions that you give to your computer in the form of text. Different operating systems have different programs for this purpose. On Mac OS X, this program is called Terminal. On Windows, you can use PowerShell or cmd.exe.
+The command line is an interface where you can type instructions, or "commands" in the form of text. Different operating systems have different programs for this purpose. On Mac OS X, this program is called Terminal. On Windows, you can use PowerShell or cmd.exe.
 
 Whatever program you choose, this will serve as the interface between you and the VIS framework. After installing VIS, you will be able to give VIS-specific commands, but there are some generic commands that you should learn first (these are the same for all operating systems):
 
