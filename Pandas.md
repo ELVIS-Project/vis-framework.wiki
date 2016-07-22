@@ -8,7 +8,7 @@
 * [Advanced _pandas_](#advanced-pandas)
 
 ## Introduction
-_pandas_ onto itself is a very powerful Python data wrangling library. This documentation focuses on how to use pandas in the best way possible for the VIS-framework. There are a lot of other uses for pandas as well, so it would only enhance your knowledge to read more about _pandas_ at the following sites:
+_pandas_ unto itself is a very powerful Python data wrangling library. This documentation focuses on how to use pandas in the best way possible for the VIS-framework. There are a lot of other uses for pandas as well, so it would only enhance your knowledge to read more about _pandas_ at the following sites:
 
 1. [Pandas Data Analysis Site](http://pandas.pydata.org)
 2. [Chris Albon's Site](http://chrisalbon.com), especially his Python/Data Wrangling sections
