@@ -1,4 +1,3 @@
-# Music21
 
 NOTE: If you used `pip install` to install the VIS Framework, Music21 was installed automatically on your machine and there is no need to complete step 1.
 
