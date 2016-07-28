@@ -25,7 +25,7 @@ If you have little or no experience with Python, it is recommended that you take
 
 ### Mac OS X
 
-If you have a Mac computer, you do not need to download Python. Simply open your command line (Terminal), type `python` and press Return. If nothing happens, you may have to specify the exact location (i.e., file path) of Python on your machine.
+If you have a Mac computer, you do not need to download Python. Simply open your command line (Terminal), type `python` and press Return. If nothing happens, you may have to specify the exact location (i.e., file path) of Python on your machine, e.g., `usr/local/python`
 
 ### Windows
 
