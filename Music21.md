@@ -16,6 +16,6 @@ The best place to explore is the Music21 site. The following links are all very 
 
 * [Music21 site](http://web.mit.edu/music21/)
 * [What is Music21?](http://web.mit.edu/music21/doc/about/what.html)
-* [Music21 Documentation](http://web.mit.edu/music21/doc/)
+* [Music21 documentation](http://web.mit.edu/music21/doc/)
 
 [Top](#start-of-content)
