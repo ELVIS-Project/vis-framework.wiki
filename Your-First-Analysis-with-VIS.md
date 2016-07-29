@@ -24,10 +24,10 @@ Now you've created a script and you're ready to start coding. The first step is 
 
 When importing an entire [library](glossary), simply type `import` followed by the name of the library, e.g.,
 
-`import music21`
-`import pandas`
-`import csv`
-etc.
+`import music21`  
+`import pandas`  
+`import csv`  
+etc.  
 
 When importing a specific tool, such as an [analyzer](glossary) from VIS, you must specify its location with the keyword `from`, e.g.,
 
@@ -43,11 +43,11 @@ It is important that all of your import statements appear together at the beginn
 
 ## 3. VIS components
 
-1. [Analyzers](#1-analyzers)
-2. [Models](#2-models)
-3. [Scripts](#3-scripts)
+* [Analyzers](#analyzers)
+* [Models](#models)
+* [Scripts](#scripts)
 
-### 1. Analyzers
+### Analyzers
 
 Analyzers, like the ones you saw in the import statements above, make up the bulk of VIS Framework. There are two different kinds of analyzers in VIS: [indexers](glossary) and [experimenters](glossary).
 
@@ -57,11 +57,11 @@ Most workflows will begin with one or more indexers to extract and organize data
 
 Once you have obtained some data, you can use experimenters to interpret them in various ways. The [frequency experimenter](glossary) can track the frequency of certain user-defined events in a piece. Other experimenters can be used to generate visualizations of your data, such as the [dendogram](glossary) and [barchart](glossary) experimenters.
 
-### 2. Models
+### Models
 
 
 
-### 3. Scripts
+### Scripts
 
 Scripts are the most specific components of the VIS Framework. Rather than combining them together to create a workflow, scripts can be used on their own. Like the scripts that you will write, many of the scripts included in the VIS Framework were written to address a specific research question. 
 
@@ -72,3 +72,5 @@ Scripts are the most specific components of the VIS Framework. Rather than combi
 Every job in the VIS Framework, whether an indexer, an experimenter, or a model, has an input and an output. To build your own analysis machine, it is important to know which jobs require which inputs to run properly.
 
 The noterest indexer, for example, takes a symbolic music file as its input, while its output is a dataframe. The vertical interval indexer, however, takes a dataframe as its input and then outputs another dataframe. The table below describes the input and output of every different job. Refer to it frequently so you know which jobs can be connected in sequence.
+
+[Top](#start-of-content)
