@@ -1,0 +1,1 @@
+![ELVIS Swoosh Image](http://elvisproject.ca/img/ELVIS_logo_swoosh-footer.png)
