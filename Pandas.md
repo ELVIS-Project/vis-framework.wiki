@@ -11,7 +11,7 @@ _pandas_ unto itself is a very powerful Python data wrangling library. This docu
 
 Greater knowledge of _pandas_ will set you on an expedient path to *VIS-ardry*. It is recommended that you work through the following paths:
 
-- [10 minutes to pandas](http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html) - Minimum
+- [10 minutes to pandas](http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html) - Minimum (Newbie)
 - [Tutorials](http://pandas.pydata.org/pandas-docs/version/0.16.2/tutorials.html) - Apprentice
 - [Cookbook](http://pandas.pydata.org/pandas-docs/version/0.16.2/cookbook.html) - *VIS-ard*
 
