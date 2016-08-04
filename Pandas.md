@@ -4,7 +4,7 @@
 * [How does VIS use _pandas_?](#how-does-vis-use-pandas)
 * [Terminology](#terminology)
 * [_Pandas_ Basics](#pandas-basics)
-* [One Step Beyond](#one-step-beyond)
+* [One Step Further](#one-step-further)
 * [Advanced _pandas_](#advanced-pandas)
 
 ## Introduction
