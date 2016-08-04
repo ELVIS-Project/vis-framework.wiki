@@ -7,3 +7,4 @@
 * [Your First Analysis with VIS](https://github.com/ELVIS-Project/vis-framework/wiki/Your-First-Analysis-with-VIS)
 * [Credits](https://github.com/ELVIS-Project/vis-framework/wiki/Credits)
 [//]: # (* [Glossary](https://github.com/ELVIS-Project/vis-framework/wiki/Glossary))
+![ELVIS Swoosh Image](http://elvisproject.ca/img/ELVIS_logo_swoosh-footer.png)
