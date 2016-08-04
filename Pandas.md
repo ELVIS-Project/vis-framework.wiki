@@ -7,11 +7,23 @@
 * [One Step Further](#one-step-further)
 
 ## Introduction
-_pandas_ unto itself is a very powerful Python data wrangling library. This documentation focuses on how to use pandas in the best way possible for the VIS-framework. There are a lot of other uses for pandas as well, so it would only enhance your knowledge to read more about _pandas_ at the following sites:
+_pandas_ unto itself is a very powerful Python data wrangling library. This documentation focuses on how to use pandas in the best way possible for the VIS-framework. 
 
-1. [Pandas Data Analysis Site](http://pandas.pydata.org)
-2. [Chris Albon's Site](http://chrisalbon.com), especially his Python/Data Wrangling sections
-3. [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2), by [Becky Sweger](http://www.swegler.com/becky/blog/2014/08/06/useful-pandas-snippets/)
+Greater knowledge of _pandas_ will set you on an expedient path to *VIS-ardry*. It is recommended that you work through the following paths:
+
+- [10 minutes to pandas](http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html) - Minimum
+- [Tutorials](http://pandas.pydata.org/pandas-docs/version/0.16.2/tutorials.html) - Apprentice
+- [Cookbook](http://pandas.pydata.org/pandas-docs/version/0.16.2/cookbook.html) - *VIS-ard*
+
+There are a lot of other uses for pandas as well, so it would only enhance your knowledge to read more about _pandas_ at the following sites (especially if the terseness of the pandas documentation is not your "thing"):
+
+- [Pandas Data Analysis Site](http://pandas.pydata.org)
+- [Chris Albon's Site](http://chrisalbon.com), especially his Python/Data Wrangling sections
+- [Useful Pandas Snippets](https://gist.github.com/bsweger/e5817488d161f37dcbd2), by [Becky Sweger](http://www.swegler.com/becky/blog/2014/08/06/useful-pandas-snippets/)
+
+
+
+
 
 [Top](#start-of-content)
 
