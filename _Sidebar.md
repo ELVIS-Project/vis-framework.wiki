@@ -1,3 +1,4 @@
+# Guide to VIS-ardry
 * [Home](https://github.com/ELVIS-Project/vis-framework/wiki)
 * [Getting Started](https://github.com/ELVIS-Project/vis-framework/wiki/Getting-Started)
 * [Music21](https://github.com/ELVIS-Project/vis-framework/wiki/Music21)
