@@ -1,4 +1,4 @@
-## The VIS Framework Documentation
+## The VIS-Framework Documentation
 
 * [Home](https://github.com/ELVIS-Project/vis-framework/wiki)
 * [Getting Started](https://github.com/ELVIS-Project/vis-framework/wiki/Getting-Started)
