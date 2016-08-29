@@ -50,6 +50,6 @@ This installation can take several minutes, but it will save lots of set-up time
 `Running setup.py install for vis-framework ... done`  
 `Successfully installed music21-2.1.2 numpy-1.11.1 pandas-0.16.2 python-dateutil-2.5.3 pytz-2016.6 six-1.10.0 vis-framework-2.4.1`  
 
-Once this installation is complete, you are ready to begin [your first analysis with VIS](your-first-analysis-with-vis).
+Once this installation is complete, you are ready to begin [your first analysis](tutorial-your-first-analysis).
 
 [Top](#start-of-content)
